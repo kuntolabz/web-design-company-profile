@@ -25,3 +25,5 @@ This project focuses on **strong frontend fundamentals** without relying on any 
 | HTML5      | Page structure & semantic markup          |
 | CSS3       | Styling, Flexbox, Grid, responsive design |
 | JavaScript | Basic interactivity & UX enhancements     |
+
+Live Preview : https://kuntolabz.github.io/Web-design-company-profile/
